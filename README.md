@@ -4,8 +4,6 @@
 
 ### Full Stack Developer • MERN Stack Developer • AI/ML Enthusiast
 
-<br>
-
 <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=26&pause=1200&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;MERN+Stack+Developer;AI%2FML+Enthusiast;Building+Modern+Web+Applications"/>
 
 <br>
